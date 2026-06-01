@@ -1,0 +1,33 @@
+-------------------------------------------------------------------------------
+Test set: com.blog.security.SecurityConfigTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 0.328 s <<< FAILURE! -- in com.blog.security.SecurityConfigTest
+com.blog.security.SecurityConfigTest.filterChain_ShouldIncludeJwtAuthenticationFilter -- Time elapsed: 0.276 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "org.springframework.security.web.SecurityFilterChain.getFilters()" because "this.securityFilterChain" is null
+	at com.blog.security.SecurityConfigTest.filterChain_ShouldIncludeJwtAuthenticationFilter(SecurityConfigTest.java:31)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.blog.security.SecurityConfigTest.securityFilterChain_ShouldIncludeUsernamePasswordAuthenticationFilter -- Time elapsed: 0.024 s <<< ERROR!
+java.lang.IllegalArgumentException: objectPostProcessor cannot be null
+	at org.springframework.util.Assert.notNull(Assert.java:172)
+	at org.springframework.security.config.annotation.AbstractConfiguredSecurityBuilder.<init>(AbstractConfiguredSecurityBuilder.java:91)
+	at org.springframework.security.config.annotation.AbstractConfiguredSecurityBuilder.<init>(AbstractConfiguredSecurityBuilder.java:78)
+	at org.springframework.security.config.annotation.web.builders.HttpSecurity.<init>(HttpSecurity.java:178)
+	at com.blog.security.SecurityConfigTest.securityFilterChain_ShouldIncludeUsernamePasswordAuthenticationFilter(SecurityConfigTest.java:51)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.blog.security.SecurityConfigTest.securityFilterChain_ShouldIncludeJwtAuthenticationFilter -- Time elapsed: 0.005 s <<< ERROR!
+java.lang.IllegalArgumentException: objectPostProcessor cannot be null
+	at org.springframework.util.Assert.notNull(Assert.java:172)
+	at org.springframework.security.config.annotation.AbstractConfiguredSecurityBuilder.<init>(AbstractConfiguredSecurityBuilder.java:91)
+	at org.springframework.security.config.annotation.AbstractConfiguredSecurityBuilder.<init>(AbstractConfiguredSecurityBuilder.java:78)
+	at org.springframework.security.config.annotation.web.builders.HttpSecurity.<init>(HttpSecurity.java:178)
+	at com.blog.security.SecurityConfigTest.securityFilterChain_ShouldIncludeJwtAuthenticationFilter(SecurityConfigTest.java:38)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
