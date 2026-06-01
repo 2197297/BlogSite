@@ -1,0 +1,26 @@
+
+server:
+  port: 8080
+
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: user-service
+          uri: http://localhost:8081
+          predicates:
+            - Path=/api/v1.0/blogsite/user/**
+
+        - id: blog-service
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/v1.0/blogsite/blogs/**
+
+
+springdoc:
+  swagger-ui:
+   urls:
+     - name: User service
+       url: /api/v1.0/blogsite/user/**
+     - name: Blog service
+       url: /api/v1.0/blogsite/blogs/**
